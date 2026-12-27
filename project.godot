@@ -1,0 +1,44 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+
+[application]
+
+config/name="LOVE YOU"
+config/version="1.0.1"
+config/description="LOVE YOU v1.0.1 — rollback to v1.0 controls (Space/W/Up jump, B dash, no K/L/J/climb/small-dash/moving blocks) + NEWEST final map: #10552, O101, H25, V14, G270, L27, ^81, <57, >47, v23, N6, M3, B0, W1(104,14), P1(22,252), dark3809, cps (67,239)(84,161)(112,87)(94,37); menu bottom line removed; continuous playlist; key legend 操作键位; spawn quotes 02/04/06; wall plaque"
+run/main_scene="res://scenes/love_you.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1600
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+gl_compatibility/driver.windows="opengl3"
+gl_compatibility/fallback_to_angle=true
+
+[debug]
+
+file_logging/enable_file_logging=false
+file_logging/enable_file_logging.pc=false
